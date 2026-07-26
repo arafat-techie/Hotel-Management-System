@@ -1,0 +1,26 @@
+[
+    {
+        "Room_no": 1,
+        "Guest_name": "",
+        "Room_type": "Single",
+        "Status": "Available",
+        "Phone": "",
+        "Address": "",
+        "ID_Proof": "",
+        "Price_per_night": 100,
+        "Check_in_time": "",
+        "Check_out_time": ""
+    },
+    {
+        "Room_no": 10,
+        "Guest_name": "",
+        "Room_type": "Single",
+        "Status": "Available",
+        "Phone": "",
+        "Address": "",
+        "ID_Proof": "",
+        "Price_per_night": 1,
+        "Check_in_time": "",
+        "Check_out_time": ""
+    }
+]
